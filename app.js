@@ -27,3 +27,13 @@ function showFriendsList() {
     list.appendChild(friendLIElement);
   }
 }
+
+function sortearAmigo() {
+  if (friends.length > 0) {
+    const randomIndex = Math.floor(friends.length * Math.random());
+
+    document.getElementById(
+      "resultado"
+    ).innerHTML = `O seu amigo secreto é ${friends[randomIndex]}`;
+  }
+}
